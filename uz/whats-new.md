@@ -2,6 +2,12 @@
 
 LivePanel yangi versiyani har 6 soatda va administrator kirganda tekshiradi; u avtomatik yoki **Yangilash** tugmasi bilan o‘rnatiladi — [Yangilanishlar va xabarnomalar](updates-notifications.md). Versiya raqami — sana va vaqt (UTC): `YYYY.MM.DD.HHMM`. Joriy versiya panel menyusining pastida ko‘rinadi. Bu sahifada oxirgi o‘zgarishlar — yangisi tepada.
 
+## 2026.11.29.1534 — O‘rnatuvchi: parol har doim ko‘rsatiladi
+
+- O‘rnatish buyrug‘i panel allaqachon o‘rnatilgan serverda qayta ishga tushirilsa, **liveadmin** uchun yangi parol yaratib, uni ekranda ko‘rsatadi — [O‘rnatish](installation.md).
+- Bir serverda bir vaqtda faqat bitta o‘rnatish ishlaydi: ikkinchisi «another LivePanel installation is already running» deb to‘xtaydi.
+- `livepanel remove` SpamAssassin’ning `/root/.spamassassin` papkasini ham o‘chiradi.
+
 ## 2026.11.29.1344 — Debian 12
 
 - Panel endi **Debian 12** ga ham o‘rnatiladi: tizim PHP’si 8.2, boshqa versiyalar (5.6–8.6) packages.sury.org’dan, ma’lumotlar bazasi MariaDB 10.11, PostgreSQL 15, WAF Nginx 1.22.1 uchun — [O‘rnatish](installation.md).

@@ -2,6 +2,12 @@
 
 LivePanel checks for a new version every 6 hours and when an administrator signs in; it installs automatically or with the **Update** button — [Updates and notifications](updates-notifications.md). The version number is the date and time (UTC): `YYYY.MM.DD.HHMM`. The current version is shown at the bottom of the panel menu. This page lists the latest changes, newest first.
 
+## 2026.11.29.1534 — Installer: the password is always shown
+
+- Run again on a server that already has the panel, the install command gives **liveadmin** a new password and shows it on the screen — [Installation](installation.md).
+- Only one installation runs on a server at a time: a second one stops with “another LivePanel installation is already running”.
+- `livepanel remove` also deletes SpamAssassin's `/root/.spamassassin` folder.
+
 ## 2026.11.29.1344 — Debian 12
 
 - The panel now also installs on **Debian 12**: system PHP 8.2, other versions (5.6–8.6) from packages.sury.org, MariaDB 10.11 as the database server, PostgreSQL 15, the WAF for Nginx 1.22.1 — [Installation](installation.md).
