@@ -2,6 +2,13 @@
 
 LivePanel checks for a new version every 6 hours and when an administrator signs in; it installs automatically or with the **Update** button — [Updates and notifications](updates-notifications.md). The version number is the date and time (UTC): `YYYY.MM.DD.HHMM`. The current version is shown at the bottom of the panel menu. This page lists the latest changes, newest first.
 
+## 2026.11.29.1344 — Debian 12
+
+- The panel now also installs on **Debian 12**: system PHP 8.2, other versions (5.6–8.6) from packages.sury.org, MariaDB 10.11 as the database server, PostgreSQL 15, the WAF for Nginx 1.22.1 — [Installation](installation.md).
+- Switching a site's PHP version no longer gives a moment of 502 errors.
+- The virus scan says plainly that the ClamAV signatures are not downloaded yet instead of reporting the site as clean.
+- BIND comes with the `dig` command.
+
 ## 2026.11.28.1825 — Maintenance mode, hotlink, SSH keys, sessions
 
 - **Maintenance mode**: your own page in place of the site, while your IP sees the site as usual — [Site settings](site-settings.md).

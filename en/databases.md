@@ -1,6 +1,6 @@
 # Databases
 
-The panel manages **MySQL 8** databases (installed with the panel) and **PostgreSQL** databases (installed from **System → Applications**). Every database belongs to one site: when the site is deleted, its databases are deleted too.
+The panel manages **MySQL 8** databases (installed with the panel; MariaDB 10.11 on Debian 12) and **PostgreSQL** databases (installed from **System → Applications**). Every database belongs to one site: when the site is deleted, its databases are deleted too.
 
 ![Databases](../images/databases.png)
 

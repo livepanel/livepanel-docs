@@ -2,6 +2,13 @@
 
 LivePanel yangi versiyani har 6 soatda va administrator kirganda tekshiradi; u avtomatik yoki **Yangilash** tugmasi bilan o‘rnatiladi — [Yangilanishlar va xabarnomalar](updates-notifications.md). Versiya raqami — sana va vaqt (UTC): `YYYY.MM.DD.HHMM`. Joriy versiya panel menyusining pastida ko‘rinadi. Bu sahifada oxirgi o‘zgarishlar — yangisi tepada.
 
+## 2026.11.29.1344 — Debian 12
+
+- Panel endi **Debian 12** ga ham o‘rnatiladi: tizim PHP’si 8.2, boshqa versiyalar (5.6–8.6) packages.sury.org’dan, ma’lumotlar bazasi MariaDB 10.11, PostgreSQL 15, WAF Nginx 1.22.1 uchun — [O‘rnatish](installation.md).
+- Sayt PHP versiyasini almashtirganda endi bir lahzalik 502 xatosi chiqmaydi.
+- Virus tekshiruvi ClamAV bazalari yuklanmagan bo‘lsa, «toza» demasdan buni aniq aytadi.
+- BIND bilan birga `dig` buyrug‘i ham o‘rnatiladi.
+
 ## 2026.11.28.1825 — Texnik xizmat rejimi, hotlink, SSH kalitlar, seanslar
 
 - **Texnik xizmat rejimi**: sayt o‘rniga o‘zingiz yozgan sahifa chiqadi, sizning IP’ingiz saytni odatdagidek ko‘radi — [Sayt sozlamalari](site-settings.md).

@@ -1,6 +1,6 @@
 # Ma’lumotlar bazalari
 
-Panel **MySQL 8** (o‘rnatish bilan birga keladi) va **PostgreSQL** (**Tizim → Ilovalar** dan o‘rnatiladi) bazalarini boshqaradi. Har bir baza bitta saytga bog‘lanadi: sayt o‘chirilsa, uning bazalari ham o‘chadi.
+Panel **MySQL 8** (o‘rnatish bilan birga keladi; Debian 12’da MariaDB 10.11) va **PostgreSQL** (**Tizim → Ilovalar** dan o‘rnatiladi) bazalarini boshqaradi. Har bir baza bitta saytga bog‘lanadi: sayt o‘chirilsa, uning bazalari ham o‘chadi.
 
 ![Ma’lumotlar bazalari](../images/databases.png)
 
