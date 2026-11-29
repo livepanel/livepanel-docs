@@ -2,6 +2,14 @@
 
 LivePanel yangi versiyani har 6 soatda va administrator kirganda tekshiradi; u avtomatik yoki **Yangilash** tugmasi bilan o‘rnatiladi — [Yangilanishlar va xabarnomalar](updates-notifications.md). Versiya raqami — sana va vaqt (UTC): `YYYY.MM.DD.HHMM`. Joriy versiya panel menyusining pastida ko‘rinadi. Bu sahifada oxirgi o‘zgarishlar — yangisi tepada.
 
+## 2026.11.29.1659 — Xavfsizlik yangilanishi
+
+Barcha serverlarga o‘rnatish tavsiya etiladi.
+
+- Backup nusxasini tiklashda ma’lumotlar bazasi faqat o‘sha bazaga ruxsati bor foydalanuvchi bilan yuklanadi: tashqaridan (Google Drive’dan) olingan nusxa endi baza serverining boshqa qismlariga ta’sir qila olmaydi — [Backup](backups.md).
+- Parolni tiklash havolasi faqat panelning o‘z manzili (panel domeni yoki server IP’si) bilan yuboriladi.
+- Panel tashrif buyuruvchining IP manzilini faqat o‘zining nginx’idan kelgan so‘rovlardan oladi: serverdagi saytlar boshqa IP nomidan kirishga urina olmaydi.
+
 ## 2026.11.29.1534 — O‘rnatuvchi: parol har doim ko‘rsatiladi
 
 - O‘rnatish buyrug‘i panel allaqachon o‘rnatilgan serverda qayta ishga tushirilsa, **liveadmin** uchun yangi parol yaratib, uni ekranda ko‘rsatadi — [O‘rnatish](installation.md).

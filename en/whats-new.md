@@ -2,6 +2,14 @@
 
 LivePanel checks for a new version every 6 hours and when an administrator signs in; it installs automatically or with the **Update** button — [Updates and notifications](updates-notifications.md). The version number is the date and time (UTC): `YYYY.MM.DD.HHMM`. The current version is shown at the bottom of the panel menu. This page lists the latest changes, newest first.
 
+## 2026.11.29.1659 — Security update
+
+Recommended for every server.
+
+- Restoring a backup copy loads its databases as a user that can reach only that database: a copy brought in from outside (Google Drive) can no longer affect the rest of the database server — [Backups](backups.md).
+- Password reset links always point to the panel's own address (a panel domain or the server's IP).
+- The panel takes the visitor's IP address only from requests of its own nginx: the sites on the server cannot claim another address.
+
 ## 2026.11.29.1534 — Installer: the password is always shown
 
 - Run again on a server that already has the panel, the install command gives **liveadmin** a new password and shows it on the screen — [Installation](installation.md).
