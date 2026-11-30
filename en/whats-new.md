@@ -2,6 +2,15 @@
 
 LivePanel checks for a new version every 6 hours and when an administrator signs in; it installs automatically or with the **Update** button — [Updates and notifications](updates-notifications.md). The version number is the date and time (UTC): `YYYY.MM.DD.HHMM`. The current version is shown at the bottom of the panel menu. This page lists the latest changes, newest first.
 
+## 2026.11.30.0705 — Security update
+
+Recommended for every server.
+
+- When the panel writes a file in a site folder, unpacks an archive, empties a folder or moves a file, it stays inside the site owner's home: a symbolic link placed in the folder cannot reach other files. This covers the antivirus quarantine too.
+- A proxy site can no longer point at the panel's internal services (phpMyAdmin, webmail, Adminer, Apache, the panel itself); proxying to your own application (for example `127.0.0.1:3000`) and to outside addresses works as before — [Site settings](site-settings.md).
+- Application installers (Joomla, Drupal, Django, Strapi, Ghost) get the admin and database passwords through the environment, not on the command line: other users of the server cannot see them during the installation — [Application installer](app-installer.md).
+- Node.js builds (Strapi, Next.js) get a memory limit sized to the server's RAM and swap: on small servers they no longer stop with "heap out of memory".
+
 ## 2026.11.29.1659 — Security update
 
 Recommended for every server.

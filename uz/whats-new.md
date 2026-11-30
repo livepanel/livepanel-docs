@@ -2,6 +2,15 @@
 
 LivePanel yangi versiyani har 6 soatda va administrator kirganda tekshiradi; u avtomatik yoki **Yangilash** tugmasi bilan o‘rnatiladi — [Yangilanishlar va xabarnomalar](updates-notifications.md). Versiya raqami — sana va vaqt (UTC): `YYYY.MM.DD.HHMM`. Joriy versiya panel menyusining pastida ko‘rinadi. Bu sahifada oxirgi o‘zgarishlar — yangisi tepada.
 
+## 2026.11.30.0705 — Xavfsizlik yangilanishi
+
+Barcha serverlarga o‘rnatish tavsiya etiladi.
+
+- Panel sayt papkasida fayl yozganda, arxiv ochganda, papkani tozalaganda yoki faylni ko‘chirganda sayt egasining uy papkasidan tashqariga chiqmaydi: papkaga qo‘yilgan symlink orqali boshqa fayllarga ta’sir qilib bo‘lmaydi. Bu antivirus karantiniga olish va qaytarishga ham tegishli.
+- Proxy saytni panelning ichki xizmatlariga (phpMyAdmin, webmail, Adminer, Apache, panelning o‘zi) yo‘naltirib bo‘lmaydi; o‘z ilovangizga (masalan `127.0.0.1:3000`) va tashqi manzillarga proxy avvalgidek ishlaydi — [Sayt sozlamalari](site-settings.md).
+- Ilova o‘rnatuvchilari (Joomla, Drupal, Django, Strapi, Ghost) admin va baza parolini buyruq qatorida emas, muhit orqali oladi: o‘rnatish vaqtida serverdagi boshqa foydalanuvchilar parolni ko‘ra olmaydi — [Ilova o‘rnatish](app-installer.md).
+- Node.js ilovalarini (Strapi, Next.js) yig‘ishda xotira chegarasi server RAM’i va swap’iga qarab beriladi: kichik serverlarda yig‘ish «heap out of memory» bilan to‘xtab qolmaydi.
+
 ## 2026.11.29.1659 — Xavfsizlik yangilanishi
 
 Barcha serverlarga o‘rnatish tavsiya etiladi.
