@@ -2,6 +2,10 @@
 
 LivePanel checks for a new version every 6 hours and when an administrator signs in; it installs automatically or with the **Update** button — [Updates and notifications](updates-notifications.md). The version number is the date and time (UTC): `YYYY.MM.DD.HHMM`. The current version is shown at the bottom of the panel menu. This page lists the latest changes, newest first.
 
+## 2026.11.30.1337 — Licenses page
+
+- **Settings → Licenses** lists the open source libraries built into the panel (Go, React, Next.js, CodeMirror, xterm and others) with their full license texts, and the software the panel installs on the server (Nginx, Apache, PHP, MariaDB, PostgreSQL, Exim, Dovecot, Roundcube, ClamAV and others) with their licenses. GNU licenses (GPL, LGPL) are marked; every license name links to its official text.
+
 ## 2026.11.30.0705 — Security update
 
 Recommended for every server.

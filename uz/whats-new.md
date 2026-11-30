@@ -2,6 +2,10 @@
 
 LivePanel yangi versiyani har 6 soatda va administrator kirganda tekshiradi; u avtomatik yoki **Yangilash** tugmasi bilan o‘rnatiladi — [Yangilanishlar va xabarnomalar](updates-notifications.md). Versiya raqami — sana va vaqt (UTC): `YYYY.MM.DD.HHMM`. Joriy versiya panel menyusining pastida ko‘rinadi. Bu sahifada oxirgi o‘zgarishlar — yangisi tepada.
 
+## 2026.11.30.1337 — Litsenziyalar bo‘limi
+
+- **Sozlamalar → Litsenziyalar**: panel tarkibidagi ochiq kodli kutubxonalar (Go, React, Next.js, CodeMirror, xterm va boshqalar) to‘liq litsenziya matnlari bilan, panel serverga o‘rnatadigan dasturlar (Nginx, Apache, PHP, MariaDB, PostgreSQL, Exim, Dovecot, Roundcube, ClamAV va boshqalar) esa litsenziyalari bilan ko‘rsatiladi. GNU litsenziyalari (GPL, LGPL) alohida belgilangan; har bir litsenziya nomi uning rasmiy matniga olib boradi.
+
 ## 2026.11.30.0705 — Xavfsizlik yangilanishi
 
 Barcha serverlarga o‘rnatish tavsiya etiladi.
